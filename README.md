@@ -23,39 +23,61 @@ OS: Tối ưu hóa cho môi trường Linux/Unix
 
 📂 Cấu trúc thư mục
 Plaintext
-├── attack/             # Chứa các script/logic thực hiện tấn công mô phỏng
-├── tools/              # Các công cụ hỗ trợ bổ trợ
-├── toolsbin/           # Chứa các file thực thi (binary) như nuclei
-├── wordlists/          # Danh sách từ điển cho quá trình fuzzing/brute-force
-├── main.py             # File khởi chạy chính của dự án
-├── pipeline.py         # Quản lý luồng xử lý tự động
-├── Dockerfile          # Cấu hình đóng gói ứng dụng vào Container
-└── requirements.txt    # Danh sách các thư viện Python cần thiết
+
+├── attack/                  # Chứa các script/logic thực hiện tấn công mô phỏng
+
+├── tools/                   # Các công cụ hỗ trợ bổ trợ
+
+├── toolsbin/                # Chứa các file thực thi (binary) như nuclei
+
+├── wordlists/               # Danh sách từ điển cho quá trình fuzzing/brute-force
+
+├── main.py                  # File khởi chạy chính của dự án
+
+├── pipeline.py              # Quản lý luồng xử lý tự động
+
+├── Dockerfile               # Cấu hình đóng gói ứng dụng vào Container
+
+└── requirements.txt         # Danh sách các thư viện Python cần thiết
+
 ⚙️ Hướng dẫn cài đặt và Sử dụng
 1. Cài đặt môi trường cục bộ
+
 Yêu cầu máy tính đã cài đặt Python 3.8+ và Pip.
 
-Bash
-# Clone dự án từ GitHub
+Clone dự án từ GitHub
 git clone https://github.com/HackerT12/Vulnerabilities-in-Web-Applications.git
 
-# Di chuyển vào thư mục dự án
+Di chuyển vào thư mục dự án 
+
 cd Vulnerabilities-in-Web-Applications
 
-# Cài đặt các thư viện cần thiết
+Cài đặt các thư viện cần thiết
+
 pip install -r requirements.txt
+
+Clone dự án từ GitHub
+
+git clone https://github.com/HackerT12/Vulnerabilities-in-Web-Applications.git
+
 2. Chạy ứng dụng
+
 Bash
+
 python main.py
+
 3. Triển khai bằng Docker (Khuyên dùng)
 Nếu bạn muốn chạy dự án trong môi trường cô lập và chuyên nghiệp hơn:
 
 Bash
-# Build Image từ Dockerfile
+
+Build Image từ Dockerfile
 docker build -t web-vuln-scanner .
 
-# Chạy Container
+
+Chạy Container
 docker run -it web-vuln-scanner
+
 📝 Định hướng phát triển
 Tích hợp thêm các công cụ như Subfinder, Amass để mở rộng phạm vi quét domain.
 
